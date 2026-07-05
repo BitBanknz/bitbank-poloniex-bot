@@ -1,0 +1,6 @@
+.env
+*.log
+state/
+dist/
+bin/
+coverage.out
